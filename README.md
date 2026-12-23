@@ -15,7 +15,7 @@
         <h2><code>ASPIRING AI ENGINEER</code></h2>
         <p>First-year student at University of Science · Exploring AI, Machine Learning and Software Engineering.</p>
         <p>
-          <img src="https://img.shields.io/badge/FOCUS-AI%20%2F%20ML-A855F7?style=flat-square&labelColor=171020" alt="AI and ML focus" />
+          <img src="https://github-readme-stats.vercel.app/api?username=KZMD-128&show_icons=true&hide=commits&hide_border=true&bg_color=0D0918&title_color=C084FC&icon_color=A78BFA&text_color=E9D5FF&border_color=6D28D9" alt="KZMD-128 GitHub statistics" />
           <img src="https://img.shields.io/badge/INTEREST-Software%20Engineering-8B5CF6?style=flat-square&labelColor=171020" alt="Software engineering interest" />
           <img src="https://img.shields.io/badge/STATUS-LEARNING-C084FC?style=flat-square&labelColor=171020" alt="Currently learning" />
         </p>
