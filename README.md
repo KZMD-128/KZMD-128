@@ -1,7 +1,6 @@
 <!--
   KZMD-128 | Cyber Violet AI Engineer Dashboard
   Profile repository name must be exactly: KZMD-128
-  Replace the LinkedIn / email placeholders in the footer if needed.
 -->
 
 <div align="center">
@@ -15,7 +14,7 @@
         <h2><code>ASPIRING AI ENGINEER</code></h2>
         <p>First-year student at University of Science · Exploring AI, Machine Learning and Software Engineering.</p>
         <p>
-          <img src="https://github-readme-stats.vercel.app/api?username=KZMD-128&show_icons=true&hide=commits&hide_border=true&bg_color=0D0918&title_color=C084FC&icon_color=A78BFA&text_color=E9D5FF&border_color=6D28D9" alt="KZMD-128 GitHub statistics" />
+          <img src="https://img.shields.io/badge/FOCUS-AI%20%2F%20ML-8B5CF6?style=flat-square&labelColor=171020" alt="AI and Machine Learning focus" />
           <img src="https://img.shields.io/badge/INTEREST-Software%20Engineering-8B5CF6?style=flat-square&labelColor=171020" alt="Software engineering interest" />
           <img src="https://img.shields.io/badge/STATUS-LEARNING-C084FC?style=flat-square&labelColor=171020" alt="Currently learning" />
         </p>
@@ -32,10 +31,10 @@
 <table>
   <tr>
     <td width="50%" align="center" valign="middle">
-      <img src="https://github-readme-stats.vercel.app/api?username=KZMD-128&show_icons=true&include_all_commits=true&hide_border=true&bg_color=0D0918&title_color=C084FC&icon_color=A78BFA&text_color=E9D5FF&border_color=6D28D9" alt="KZMD-128 GitHub statistics" />
+      <img src="https://github-readme-stats.vercel.app/api?username=KZMD-128&show_icons=true&hide=commits&hide_border=true&bg_color=0D0918&title_color=C084FC&icon_color=A78BFA&text_color=E9D5FF&border_color=6D28D9" alt="KZMD-128 GitHub statistics" />
     </td>
     <td width="50%" align="center" valign="middle">
-      <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=KZMD-128&theme=github_dark&title_color=C084FC&text_color=E9D5FF&bg_color=0D0918&border_color=6D28D9&icon_color=A78BFA&chart_color=A855F7" alt="KZMD-128 contribution activity" />
+      <img src="https://github-readme-activity-graph.vercel.app/graph?username=KZMD-128&bg_color=0D0918&color=E9D5FF&title_color=C084FC&line=A78BFA&point=C084FC&area=true&hide_border=true&days=90&custom_title=Contribution%20Activity" alt="KZMD-128 contribution activity graph" />
     </td>
   </tr>
 </table>
@@ -79,7 +78,6 @@
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
   <img src="https://img.shields.io/badge/Machine%20Learning-7C3AED?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Machine Learning" />
 </p>
-
 <sub>Tools and topics I'm learning and exploring — not a claim of professional-level expertise.</sub>
 
 ## ◈ FEATURED PROJECTS
@@ -127,8 +125,6 @@
   <a href="https://www.linkedin.com/in/h%E1%BB%93ng-ph%C3%BAc-088656430">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn profile" />
   </a>
-  <!-- Replace YOUR_EMAIL with an address you are comfortable making public, then uncomment the next line. -->
-  <!-- <a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/Email-Contact-C084FC?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a> -->
 </div>
 
 <br />
