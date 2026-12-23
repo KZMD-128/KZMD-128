@@ -34,7 +34,7 @@
       <img src="https://github-readme-stats.vercel.app/api?username=KZMD-128&show_icons=true&hide=commits&hide_border=true&bg_color=0D0918&title_color=C084FC&icon_color=A78BFA&text_color=E9D5FF&border_color=6D28D9" alt="KZMD-128 GitHub statistics" />
     </td>
     <td width="50%" align="center" valign="middle">
-      <img src="https://github-readme-activity-graph.vercel.app/graph?username=KZMD-128&bg_color=0D0918&color=E9D5FF&title_color=C084FC&line=A78BFA&point=C084FC&area=true&hide_border=true&days=90&custom_title=Contribution%20Activity" alt="KZMD-128 contribution activity graph" />
+      <img src="https://gitshine.com/graph?username=KZMD-128&bg_color=0D0918&color=E9D5FF&title_color=C084FC&line=A78BFA&point=C084FC&area=true&hide_border=true&days=90&custom_title=Contribution%20Activity" alt="KZMD-128 contribution activity graph" />
     </td>
   </tr>
 </table>
@@ -113,7 +113,7 @@
 ## ◈ GITHUB ACHIEVEMENTS
 
 <div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=KZMD-128&theme=dracula&column=5&row=1&margin-w=8&margin-h=0&no-bg=true&no-frame=true" alt="KZMD-128 GitHub achievements" />
+  <img src="https://gitshine.com/trophy?username=KZMD-128&theme=dracula&column=5&row=1&margin-w=8&margin-h=0&no-bg=true&no-frame=true" alt="KZMD-128 GitHub achievements" />
 </div>
 
 ## ◈ CONNECT WITH ME
