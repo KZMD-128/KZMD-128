@@ -1,0 +1,138 @@
+<!--
+  KZMD-128 | Cyber Violet AI Engineer Dashboard
+  Profile repository name must be exactly: KZMD-128
+  Replace the LinkedIn / email placeholders in the footer if needed.
+-->
+
+<div align="center">
+  <table>
+    <tr>
+      <td width="24%" align="center" valign="middle">
+        <img src="./assets/kzmd-logo.svg" width="180" alt="KZMD geometric hexagon logo" />
+      </td>
+      <td width="76%" align="left" valign="middle">
+        <h1>KZMD-128</h1>
+        <h2><code>ASPIRING AI ENGINEER</code></h2>
+        <p>First-year student at University of Science · Exploring AI, Machine Learning and Software Engineering.</p>
+        <p>
+          <img src="https://img.shields.io/badge/FOCUS-AI%20%2F%20ML-A855F7?style=flat-square&labelColor=171020" alt="AI and ML focus" />
+          <img src="https://img.shields.io/badge/INTEREST-Software%20Engineering-8B5CF6?style=flat-square&labelColor=171020" alt="Software engineering interest" />
+          <img src="https://img.shields.io/badge/STATUS-LEARNING-C084FC?style=flat-square&labelColor=171020" alt="Currently learning" />
+        </p>
+        <p><sub><b>BUILD. LEARN. IMPROVE.</b></sub></p>
+      </td>
+    </tr>
+  </table>
+</div>
+
+---
+
+## ◈ GITHUB ANALYTICS
+
+<table>
+  <tr>
+    <td width="50%" align="center" valign="middle">
+      <img src="https://github-readme-stats.vercel.app/api?username=KZMD-128&show_icons=true&include_all_commits=true&hide_border=true&bg_color=0D0918&title_color=C084FC&icon_color=A78BFA&text_color=E9D5FF&border_color=6D28D9" alt="KZMD-128 GitHub statistics" />
+    </td>
+    <td width="50%" align="center" valign="middle">
+      <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=KZMD-128&theme=github_dark&title_color=C084FC&text_color=E9D5FF&bg_color=0D0918&border_color=6D28D9&icon_color=A78BFA&chart_color=A855F7" alt="KZMD-128 contribution activity" />
+    </td>
+  </tr>
+</table>
+
+## ◈ ABOUT ME
+
+<table>
+  <tr>
+    <td width="42%" valign="top">
+      <h3>PROFILE</h3>
+      <p>Driven by curiosity and a passion for exploration. I enjoy understanding how software works and building a strong foundation for intelligent systems.</p>
+      <p><sub>Based in Vietnam · University of Science</sub></p>
+    </td>
+    <td width="58%" valign="top">
+      <h3>CURRENT FOCUS</h3>
+      <table>
+        <tr>
+          <td width="9%" align="center">⌘</td>
+          <td><b>Programming Foundations</b><br /><sub>Writing clear code and strengthening problem-solving skills.</sub></td>
+        </tr>
+        <tr>
+          <td align="center">∑</td>
+          <td><b>Mathematics for AI</b><br /><sub>Building the mathematical foundations behind machine learning.</sub></td>
+        </tr>
+        <tr>
+          <td align="center">◇</td>
+          <td><b>Machine Learning</b><br /><sub>Understanding models through reasoning, implementation and experiments.</sub></td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+</table>
+
+## ◈ TECHNOLOGY STACK
+
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
+  <img src="https://img.shields.io/badge/MATLAB-E16737?style=for-the-badge&logo=mathworks&logoColor=white" alt="MATLAB" />
+  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/Machine%20Learning-7C3AED?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Machine Learning" />
+</p>
+
+<sub>Tools and topics I'm learning and exploring — not a claim of professional-level expertise.</sub>
+
+## ◈ FEATURED PROJECTS
+
+<table>
+  <tr>
+    <td width="62%" valign="top">
+      <p><img src="https://img.shields.io/badge/MAIN%20PROJECT-C084FC?style=flat-square&labelColor=241331" alt="Main project" /></p>
+      <h3><a href="https://github.com/KZMD-128/Software-Maintenance-Intelligence-SMI">Software Maintenance Intelligence</a></h3>
+      <p>An AI-powered system designed to help developers classify, retrieve and investigate software issues using historical development data and real-world evidence.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+        <img src="https://img.shields.io/badge/Software%20Engineering-6D28D9?style=flat-square" alt="Software Engineering" />
+      </p>
+      <a href="https://github.com/KZMD-128/Software-Maintenance-Intelligence-SMI">VIEW PROJECT ↗</a>
+    </td>
+    <td width="38%" valign="top">
+      <p><img src="https://img.shields.io/badge/SECONDARY%20PROJECT-8B5CF6?style=flat-square&labelColor=241331" alt="Secondary project" /></p>
+      <h3><a href="https://github.com/KZMD-128/machine-learning-from-first-principles">Machine Learning From First Principles</a></h3>
+      <p>Understanding machine learning through mathematical reasoning, implementation and reproducible experiments.</p>
+      <p><img src="https://img.shields.io/badge/Jupyter%20Notebook-F37626?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter Notebook" /></p>
+      <a href="https://github.com/KZMD-128/machine-learning-from-first-principles">VIEW PROJECT ↗</a>
+    </td>
+  </tr>
+</table>
+
+## ◈ WAKATIME · CODING ANALYTICS
+
+<!--START_SECTION:waka-->
+<p align="center"><sub>WakaTime metrics will appear here after the WakaTime integration is configured.</sub></p>
+<!--END_SECTION:waka-->
+
+## ◈ GITHUB ACHIEVEMENTS
+
+<div align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=KZMD-128&theme=dracula&column=5&row=1&margin-w=8&margin-h=0&no-bg=true&no-frame=true" alt="KZMD-128 GitHub achievements" />
+</div>
+
+## ◈ CONNECT WITH ME
+
+<div align="center">
+  <a href="https://github.com/KZMD-128">
+    <img src="https://img.shields.io/badge/GitHub-KZMD--128-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" />
+  </a>
+  <a href="https://www.linkedin.com/in/h%E1%BB%93ng-ph%C3%BAc-088656430">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn profile" />
+  </a>
+  <!-- Replace YOUR_EMAIL with an address you are comfortable making public, then uncomment the next line. -->
+  <!-- <a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/Email-Contact-C084FC?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a> -->
+</div>
+
+<br />
+
+<div align="center">
+  <sub><b>KZMD-128</b> · BUILDING INTELLIGENT SYSTEMS</sub>
+</div>

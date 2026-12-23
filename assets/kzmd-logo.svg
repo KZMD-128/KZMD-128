@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">KZMD Geometric Logo</title>
+  <desc id="desc">A stylized violet K inside a glowing geometric hexagon, with KZMD lettering.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1C102A"/>
+      <stop offset="1" stop-color="#090611"/>
+    </linearGradient>
+    <linearGradient id="violet" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F0ABFC"/>
+      <stop offset="0.48" stop-color="#C084FC"/>
+      <stop offset="1" stop-color="#7C3AED"/>
+    </linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="9" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <rect x="10" y="10" width="492" height="492" rx="68" fill="url(#bg)" stroke="#33204A" stroke-width="2"/>
+  <path d="M256 42 430 143v201L256 444 82 344V143Z" fill="#120B1C" stroke="#5B2C83" stroke-width="12" opacity=".65" filter="url(#glow)"/>
+  <path d="M256 42 430 143v201L256 444 82 344V143Z" fill="none" stroke="url(#violet)" stroke-width="10" stroke-linejoin="round"/>
+  <path d="M256 63 411 153v181L256 423 101 334V153Z" fill="none" stroke="#A855F7" stroke-width="2" opacity=".55"/>
+  <g fill="none" stroke="url(#violet)" stroke-width="25" stroke-linecap="square" stroke-linejoin="miter" filter="url(#glow)">
+    <path d="M188 157v177"/>
+    <path d="M188 250 313 151"/>
+    <path d="M222 292 320 365"/>
+  </g>
+  <path d="M188 157v177M188 250 313 151M222 292 320 365" fill="none" stroke="#F3E8FF" stroke-width="8" stroke-linecap="square" stroke-linejoin="miter" opacity=".9"/>
+  <text x="256" y="397" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="38" font-weight="800" letter-spacing="8" fill="#E9D5FF">KZMD</text>
+</svg>
