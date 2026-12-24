@@ -107,7 +107,15 @@
 ## ◈ WAKATIME · CODING ANALYTICS
 
 <!--START_SECTION:waka-->
-<p align="center"><sub>WakaTime metrics will appear here after the WakaTime integration is configured.</sub></p>
+![Code Time](http://img.shields.io/badge/Code%20Time-11%20mins-blue?style=flat)
+
+📊 **This Week I Spent My Time On** 
+
+💬 Programming Languages: 
+<svg width="720" viewBox="0 0 720 44" xmlns="http://www.w3.org/2000/svg"><text x="0" y="16" font-family="monospace" font-size="13" fill="#E9D5FF">Other</text><text x="170" y="16" font-family="monospace" font-size="13" fill="#B9A4D0">4 mins</text><rect x="280" y="6" width="360" height="8" rx="4" fill="#2D1B43"/><rect x="280" y="6" width="360" height="8" rx="4" fill="#C084FC"/><text x="648" y="16" font-family="monospace" font-size="12" fill="#B9A4D0">100.00%</text></svg>
+
+
+
 <!--END_SECTION:waka-->
 
 ## ◈ GITHUB ACHIEVEMENTS
