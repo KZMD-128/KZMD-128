@@ -4,24 +4,18 @@
 -->
 
 <div align="center">
-  <table>
-    <tr>
-      <td width="24%" align="center" valign="middle">
-        <img src="./assets/kzmd-logo.svg" width="180" alt="KZMD geometric hexagon logo" />
-      </td>
-      <td width="76%" align="left" valign="middle">
-        <h1>KZMD-128</h1>
-        <h2><code>ASPIRING AI ENGINEER</code></h2>
-        <p>First-year student at University of Science · Exploring AI, Machine Learning and Software Engineering.</p>
-        <p>
-          <img src="https://img.shields.io/badge/FOCUS-AI%20%2F%20ML-8B5CF6?style=flat-square&labelColor=171020" alt="AI and Machine Learning focus" />
-          <img src="https://img.shields.io/badge/INTEREST-Software%20Engineering-8B5CF6?style=flat-square&labelColor=171020" alt="Software engineering interest" />
-          <img src="https://img.shields.io/badge/STATUS-LEARNING-C084FC?style=flat-square&labelColor=171020" alt="Currently learning" />
-        </p>
-        <p><sub><b>BUILD. LEARN. IMPROVE.</b></sub></p>
-      </td>
-    </tr>
-  </table>
+  <h1>KZMD-128</h1>
+  <h2><code>ASPIRING AI ENGINEER</code></h2>
+
+  <p>First-year student at University of Science · Exploring AI, Machine Learning and Software Engineering.</p>
+
+  <p>
+    <img src="https://img.shields.io/badge/FOCUS-AI%20%2F%20ML-8B5CF6?style=flat-square&labelColor=171020" alt="AI and Machine Learning focus" />
+    <img src="https://img.shields.io/badge/INTEREST-Software%20Engineering-8B5CF6?style=flat-square&labelColor=171020" alt="Software engineering interest" />
+    <img src="https://img.shields.io/badge/STATUS-LEARNING-C084FC?style=flat-square&labelColor=171020" alt="Currently learning" />
+  </p>
+
+  <p><sub><b>BUILD. LEARN. IMPROVE.</b></sub></p>
 </div>
 
 ---
