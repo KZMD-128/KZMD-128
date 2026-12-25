@@ -106,7 +106,7 @@
 📊 **This Week I Spent My Time On** 
 
 💬 Programming Languages: 
-<svg width="720" viewBox="0 0 720 44" xmlns="http://www.w3.org/2000/svg"><text x="0" y="16" font-family="monospace" font-size="13" fill="#E9D5FF">Other</text><text x="170" y="16" font-family="monospace" font-size="13" fill="#B9A4D0">4 mins</text><rect x="280" y="6" width="360" height="8" rx="4" fill="#2D1B43"/><rect x="280" y="6" width="360" height="8" rx="4" fill="#C084FC"/><text x="648" y="16" font-family="monospace" font-size="12" fill="#B9A4D0">100.00%</text></svg>
+<svg width="720" viewBox="0 0 720 68" xmlns="http://www.w3.org/2000/svg"><text x="0" y="16" font-family="monospace" font-size="13" fill="#E9D5FF">Other</text><text x="170" y="16" font-family="monospace" font-size="13" fill="#B9A4D0">4 mins</text><rect x="280" y="6" width="360" height="8" rx="4" fill="#2D1B43"/><rect x="280" y="6" width="197" height="8" rx="4" fill="#C084FC"/><text x="648" y="16" font-family="monospace" font-size="12" fill="#B9A4D0">54.74%</text><text x="0" y="40" font-family="monospace" font-size="13" fill="#E9D5FF">Python</text><text x="170" y="40" font-family="monospace" font-size="13" fill="#B9A4D0">3 mins</text><rect x="280" y="30" width="360" height="8" rx="4" fill="#2D1B43"/><rect x="280" y="30" width="163" height="8" rx="4" fill="#C084FC"/><text x="648" y="40" font-family="monospace" font-size="12" fill="#B9A4D0">45.26%</text></svg>
 
 
 
