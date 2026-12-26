@@ -98,12 +98,12 @@
 ## ◈ WAKATIME · CODING ANALYTICS
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-11%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-14%20mins-blue?style=flat)
 
 📊 **This Week I Spent My Time On** 
 
 💬 Programming Languages: 
-<svg width="720" viewBox="0 0 720 68" xmlns="http://www.w3.org/2000/svg"><text x="0" y="16" font-family="monospace" font-size="13" fill="#E9D5FF">Other</text><text x="170" y="16" font-family="monospace" font-size="13" fill="#B9A4D0">4 mins</text><rect x="280" y="6" width="360" height="8" rx="4" fill="#2D1B43"/><rect x="280" y="6" width="197" height="8" rx="4" fill="#C084FC"/><text x="648" y="16" font-family="monospace" font-size="12" fill="#B9A4D0">54.74%</text><text x="0" y="40" font-family="monospace" font-size="13" fill="#E9D5FF">Python</text><text x="170" y="40" font-family="monospace" font-size="13" fill="#B9A4D0">3 mins</text><rect x="280" y="30" width="360" height="8" rx="4" fill="#2D1B43"/><rect x="280" y="30" width="163" height="8" rx="4" fill="#C084FC"/><text x="648" y="40" font-family="monospace" font-size="12" fill="#B9A4D0">45.26%</text></svg>
+<svg width="720" viewBox="0 0 720 92" xmlns="http://www.w3.org/2000/svg"><text x="0" y="16" font-family="monospace" font-size="13" fill="#E9D5FF">Python</text><text x="170" y="16" font-family="monospace" font-size="13" fill="#B9A4D0">36 mins</text><rect x="280" y="6" width="360" height="8" rx="4" fill="#2D1B43"/><rect x="280" y="6" width="324" height="8" rx="4" fill="#C084FC"/><text x="648" y="16" font-family="monospace" font-size="12" fill="#B9A4D0">89.96%</text><text x="0" y="40" font-family="monospace" font-size="13" fill="#E9D5FF">Other</text><text x="170" y="40" font-family="monospace" font-size="13" fill="#B9A4D0">4 mins</text><rect x="280" y="30" width="360" height="8" rx="4" fill="#2D1B43"/><rect x="280" y="30" width="36" height="8" rx="4" fill="#C084FC"/><text x="648" y="40" font-family="monospace" font-size="12" fill="#B9A4D0">9.99%</text><text x="0" y="64" font-family="monospace" font-size="13" fill="#E9D5FF">JSON</text><text x="170" y="64" font-family="monospace" font-size="13" fill="#B9A4D0">0 secs</text><rect x="280" y="54" width="360" height="8" rx="4" fill="#2D1B43"/><rect x="280" y="54" width="0" height="8" rx="4" fill="#C084FC"/><text x="648" y="64" font-family="monospace" font-size="12" fill="#B9A4D0">0.05%</text></svg>
 
 
 
